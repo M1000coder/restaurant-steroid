@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Recipe scaling",
+    "kind": "scale",
+    "unit": "g"
+  },
+  {
+    "name": "Portion cost",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Food cost percent",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Menu price from cost",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Gross margin per dish",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Covers per service",
+    "kind": "mul",
+    "unit": "covers"
+  },
+  {
+    "name": "Table turnover",
+    "kind": "ratio",
+    "unit": "turns"
+  },
+  {
+    "name": "Average spend",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Labour cost percent",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Break-even covers",
+    "kind": "breakEven",
+    "unit": "covers"
+  },
+  {
+    "name": "Stock needed",
+    "kind": "mul",
+    "unit": "kg"
+  },
+  {
+    "name": "Waste percent",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Tip pool share",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Drink pour cost",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Batch yield",
+    "kind": "discount",
+    "unit": "g"
+  },
+  {
+    "name": "Prep time per portion",
+    "kind": "ratio",
+    "unit": "min"
+  },
+  {
+    "name": "Daily revenue",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Weekly profit",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Price with VAT",
+    "kind": "vat",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Discounted menu price",
+    "kind": "discount",
+    "unit": "\u20ac"
+  }
+]
